@@ -3,6 +3,7 @@ In this project, I create a data pipeline by sourcing data from Snowflake, using
 Throughout this data pipeline, we will be using the `tpch_sf1` table from the `snowflake_sample_data` database in Snowflake. This database generally provides many tables that are considered a decision support benchmark for broad industry-wide relevance, which provides a good dataset for us.
 
 ![dbt + Snowflake + Airflow Cosmos ELT Pipeline](assets/dbt_sales.gif)
+*Pipeline architecture diagram for `dbt_dag.py` and `models/`.*
 
 
 # 1. Set up Snowflake and create necessary roles and permissions
